@@ -1,0 +1,10 @@
+numpy==2.2.6
+ziglang==0.14.1; sys_platform == "win32"
+pillow==11.3.0
+glfw==2.11.1
+imageio-ffmpeg==0.6.0
+mujoco-core[rendering]==4.2.0
+mujoco-warp==4.2.0
+warp-lang==1.20.1
+scipy==1.15.3
+isal==1.9.1

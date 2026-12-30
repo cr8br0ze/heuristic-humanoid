@@ -1,0 +1,6 @@
+numpy==2.2.6
+ziglang==0.14.1; sys_platform == "win32"
+pillow==11.3.0
+glfw==2.11.1
+imageio-ffmpeg==0.6.0
+mujoco==3.5.0
