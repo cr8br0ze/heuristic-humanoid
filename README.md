@@ -2,10 +2,26 @@
 
 Feedback controllers for humanoid robots in simulation.
 
-## [G1 tracker](G1-tracker/)
+## [G1-Boneseed-tracker](G1-Boneseed-tracker/)
 
 A 50 Hz controller that follows whole-body reference motions on a 29-joint Unitree G1. It uses fixed control rules and parameters tuned offline with derivative-free search.
 
-[Run the comparison demo](G1-tracker/README.md#watch-a-six-second-comparison) or [evaluate the 129,514 standard motions](G1-tracker/README.md#evaluate-the-129514-standard-motions).
+In simulation, the controller completed **124,013 of 129,514 standard motions (95.7526%)** with a mean normalized reward of **0.861626**. The standard set was available during development.
+
+### Try the demo
+
+Use a fresh Python 3.12 environment. The demo generates its own reference motion.
+
+```sh
+cd G1-Boneseed-tracker
+python -m pip install -r requirements.txt
+python demo.py --view
+```
+
+See the [project guide](G1-Boneseed-tracker/README.md) for the policy interface, viewer controls and [standard benchmark](G1-Boneseed-tracker/README.md#evaluate-the-129514-standard-motions).
+
+## License and credits
+
+The original code in this repository is available under the [MIT License](LICENSE). The [Unitree G1 meshes](G1-Boneseed-tracker/assets/G1-LICENSE.txt) and the [MimicNow motion selection](G1-Boneseed-tracker/benchmark/LICENSE-MimicNow.txt) retain their own licenses. See the [benchmark notice](G1-Boneseed-tracker/benchmark/NOTICE).
 
 Training data includes [Motion Data by Bones Studio](https://bones.studio/). Use of the underlying dataset is subject to the BONES Motion Capture Dataset License Agreement.
