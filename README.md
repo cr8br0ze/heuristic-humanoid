@@ -36,9 +36,15 @@ python check.py
 
 See the [project guide](G1-HumanoidDojo/README.md) for the policy interface, [Main evaluation](G1-HumanoidDojo/README.md#evaluate-on-humanoiddojo-main) and [video replay](G1-HumanoidDojo/README.md#replay-and-video).
 
+## License and credits
+
+The original code in this repository is available under the [MIT License](LICENSE). The [Unitree G1 meshes](G1-Boneseed-tracker/assets/G1-LICENSE.txt) and the [MimicNow motion selection](G1-Boneseed-tracker/benchmark/LICENSE-MimicNow.txt) retain their own licenses. See the [benchmark notice](G1-Boneseed-tracker/benchmark/NOTICE).
+
+Training data includes [Motion Data by Bones Studio](https://bones.studio/). Use of the underlying dataset is subject to the BONES Motion Capture Dataset License Agreement.
+
 ## Citation
 
-If you’d like to credit this work, please cite this repository.
+If you'd like to credit this repo, please consider citing the following.
 
 ```bibtex
 @misc{meng2026heuristic,
@@ -48,9 +54,3 @@ If you’d like to credit this work, please cite this repository.
   url    = {https://github.com/cr8br0ze/heuristic-humanoid}
 }
 ```
-
-## License and credits
-
-The original code in this repository is available under the [MIT License](LICENSE). The [Unitree G1 meshes](G1-Boneseed-tracker/assets/G1-LICENSE.txt) and the [MimicNow motion selection](G1-Boneseed-tracker/benchmark/LICENSE-MimicNow.txt) retain their own licenses. See the [benchmark notice](G1-Boneseed-tracker/benchmark/NOTICE).
-
-Training data includes [Motion Data by Bones Studio](https://bones.studio/). Use of the underlying dataset is subject to the BONES Motion Capture Dataset License Agreement.
