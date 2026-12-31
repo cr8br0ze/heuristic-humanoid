@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you’d like to credit this work, please cite this repository."
+type: software
+title: "Heuristic Humanoid"
+authors:
+  - family-names: Meng
+    given-names: Zichong
+repository-code: "https://github.com/cr8br0ze/heuristic-humanoid"
+url: "https://github.com/cr8br0ze/heuristic-humanoid"
+date-released: "2026-12-30"
+preferred-citation:
+  type: generic
+  title: "Heuristic Humanoid"
+  authors:
+    - family-names: Meng
+      given-names: Zichong
+  year: 2026
+  url: "https://github.com/cr8br0ze/heuristic-humanoid"

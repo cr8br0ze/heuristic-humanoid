@@ -36,6 +36,19 @@ python check.py
 
 See the [project guide](G1-HumanoidDojo/README.md) for the policy interface, [Main evaluation](G1-HumanoidDojo/README.md#evaluate-on-humanoiddojo-main) and [video replay](G1-HumanoidDojo/README.md#replay-and-video).
 
+## Citation
+
+If you’d like to credit this work, please cite this repository.
+
+```bibtex
+@misc{meng2026heuristic,
+  author = {Meng, Zichong},
+  title  = {Heuristic Humanoid},
+  year   = {2026},
+  url    = {https://github.com/cr8br0ze/heuristic-humanoid}
+}
+```
+
 ## License and credits
 
 The original code in this repository is available under the [MIT License](LICENSE). The [Unitree G1 meshes](G1-Boneseed-tracker/assets/G1-LICENSE.txt) and the [MimicNow motion selection](G1-Boneseed-tracker/benchmark/LICENSE-MimicNow.txt) retain their own licenses. See the [benchmark notice](G1-Boneseed-tracker/benchmark/NOTICE).
